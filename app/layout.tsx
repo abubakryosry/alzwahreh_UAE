@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://alzwahreh.com"),
 
   title: {
-    default: "AL ZWAHREH | Clothing Supplier in UAE",
+    default: "ISSAM ALZWAHREH GOODS WHOLESALERS CO. L.L.C S.O.C | Clothing Supplier in UAE",
     template: "%s | AL ZWAHREH",
   },
 
