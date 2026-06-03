@@ -35,8 +35,7 @@ export default function Footer() {
   <h3 className="text-black font-semibold mb-3">Our Office</h3>
 
   <p className="leading-relaxed text-gray-600">
-    Office 105-4, Riqaa Al Buteen Plaza Building,
-    Al Muraqqabat, Deira, Dubai, UAE
+    Office 509, Al Bakhit Center Building, Al Khabessi, Dubai
   </p>
 
   <p>
