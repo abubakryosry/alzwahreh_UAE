@@ -41,8 +41,8 @@ export default function Footer() {
 
   <p>
     <span className="text-gray-500 text-xs uppercase tracking-wide block mb-0.5">Phone</span>
-    <a href="tel:+971522131465" className="hover:text-[#E43D12] transition font-medium">
-      +971 52 213 1465
+    <a href="tel:+97145790314" className="hover:text-[#E43D12] transition font-medium">
+      +971 45 790 314
     </a>
   </p>
 
@@ -51,6 +51,10 @@ export default function Footer() {
     <a href="mailto:info@alzwahreh.com" className="hover:text-[#E43D12] transition font-medium">
       info@alzwahreh.com
     </a>
+  </p>
+  <p>
+    <span className="text-gray-500 text-xs uppercase tracking-wide block mb-0.5">PO Box</span>
+       22519
   </p>
 </div>
 
