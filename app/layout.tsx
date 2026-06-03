@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   authors: [{ name: "AL ZWAHREH" }],
 
   openGraph: {
-    title: "AL ZWAHREH | Clothing Supplier in UAE",
+    title: "ISSAM ALZWAHREH Goods Wholesalers CO. L.L.C S.O.C | UAE",
     description:
       "Premium clothing supplier in UAE providing high-quality apparel for businesses and retailers.",
     url: "https://alzwahreh.com",
